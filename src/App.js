@@ -20,9 +20,9 @@ function App() {
         <h2 className="logo">Oleg Markov</h2>
 
         <nav>
-          <a href="#">Главная</a>
-          <a href="#">Обо мне</a>
-          <a href="#">Связаться</a>
+         <div className="a">Главная</div>
+         <div className="a">Обо мне</div>
+         <div className="a">Связаться</div>
         </nav>
       </header>
 
