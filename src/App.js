@@ -3,72 +3,91 @@ import './App.css';
 function App() {
   return (
     <div className="container">
-
-      {/* HEADER */}
-
       <div class="head">
-        <div class="ka1">WIX</div>
-        <div class="ka2">💻|📱</div>
-        <div class="ka3">
-          <div>Нажмите «Редактировать», чтобы создать свой сайт</div>
-          <div class="kala">Редактировать</div>
-        </div>
-      </div>
-
-
-      <header className="header">
-        <h2 className="logo">Oleg Markov</h2>
-
-        <nav>
-         <div className="a">Главная</div>
-         <div className="a">Обо мне</div>
-         <div className="a">Связаться</div>
-        </nav>
-      </header>
-
-      {/* GALLERY */}
-      <section className="gallery">
-
-        <div className="card img1">
-          <img src="https://static.wixstatic.com/media/d78df6_4517dc1e0b1545bf84dccd915203c870.jpg/v1/fill/w_302,h_302,al_c,q_80,usm_0.66_1.00_0.01/d78df6_4517dc1e0b1545bf84dccd915203c870.jpg" alt=""/>
-        </div>
-        <div className="card img2">
-          <img src="https://static.wixstatic.com/media/d78df6_9f4f79dd27814710b261e3acb931156e.jpg/v1/fill/w_302,h_453,al_c,q_80,usm_0.66_1.00_0.01/d78df6_9f4f79dd27814710b261e3acb931156e.jpg" alt=""/>
-        </div>
-        <div className="card img3">
-          <img src="https://static.wixstatic.com/media/d78df6_914d12d64a57420c99737b9933ebe7fc.jpg/v1/fill/w_302,h_302,al_c,q_80,usm_0.66_1.00_0.01/d78df6_914d12d64a57420c99737b9933ebe7fc.jpg" alt=""/>
+        <div class="ka">Company name</div>
+        <div class="kara">
+          <div>Features</div>
+          <div>Enterprise</div>
+          <div>Support</div>
+          <div>Pricing</div>
+          <div class="loo">Sign Up</div>
         </div>
 
-        <div className="card img4">
-                    <img src="https://static.wixstatic.com/media/d78df6_3eea4c192eed4667a602ead5652459c5.jpg/v1/fill/w_302,h_302,al_c,q_80,usm_0.66_1.00_0.01/d78df6_3eea4c192eed4667a602ead5652459c5.jpg" alt=""/>
-        </div>
-        <div className="card img5">
-                    <img src="https://static.wixstatic.com/media/d78df6_b572be78b8984e2db58978eb21e433d7.jpg/v1/fill/w_302,h_302,al_c,q_80,usm_0.66_1.00_0.01/d78df6_b572be78b8984e2db58978eb21e433d7.jpg" alt=""/>
         </div>
 
-        <div className="card img6">
-                    <img src="https://static.wixstatic.com/media/d78df6_afe9335eb67640c988d648f7671308e5.jpg/v1/fill/w_302,h_302,al_c,q_80,usm_0.66_1.00_0.01/d78df6_afe9335eb67640c988d648f7671308e5.jpg" alt=""/>
+        <div class="pri">Pricing</div>
+        <div class="pree">Quickly build an effective pricing table for your potential customers with this <br /> Bootstrap example. It's built with default Bootstrap components and utilities with <br /> little customization.</div>
+        
+
+        <div class="karta">
+          <div class="karda">
+            <div class="daa">FREE</div>
+            <div class="joo">
+              <div>$0</div> / mo
+            </div>
+            <div class="mee">10 users included <br/>
+                             2 GB of storage <br/>
+                             Email support <br/>
+                             Help center access</div>
+                   <div class="bee">Sign up for free</div>                    
+          </div>
+          
+          <div class="karda">
+            <div class="daa">Pro</div>
+            <div class="joo">
+              <div>$15</div> / mo
+            </div>
+            <div class="mee">20 users included <br/>
+                             2 GB of storage <br/>
+                             Email support <br/>
+                             Help center access</div>
+                   <div class="bee2">Get started</div>                    
+          </div>
+          <div class="karda">
+            <div class="daa">Enterprise</div>
+            <div class="joo">
+              <div>$29</div> / mo
+            </div>
+            <div class="mee">30 users included <br/>
+                             2 GB of storage <br/>
+                             Email support <br/>
+                             Help center access</div>
+                   <div class="bee2">Contact us</div>                    
+          </div>
         </div>
 
-        <div className="card img7">
-                    <img src="https://static.wixstatic.com/media/d78df6_b9747effc3074458a295cf5674f8c73c.jpg/v1/fill/w_302,h_302,al_c,q_80,usm_0.66_1.00_0.01/d78df6_b9747effc3074458a295cf5674f8c73c.jpg" alt=""/>
+        <div class="marta">
+          <div class="xar">
+          <div class="kaa">
+             <img src="https://getbootstrap.com/docs/4.0/assets/brand/bootstrap-solid.svg" alt=""/>
+            <div class="se">© 2017-2018</div>
+          </div>
+          </div>
+          <div class="xar">
+            <div class="km">Features</div>
+            <div class="kio">Cool stuff <br/>
+              Random feature <br/>
+                Team feature <br/>
+Stuff for developers <br/>
+Another one  <br/>
+Last time</div>
+          </div>
+          <div class="xar">
+            <div class="km">Resources</div>
+            <div class="kio">Resource <br/>
+Resource name <br/>
+Another resource <br/>
+Final resource</div>
+          </div>
+          <div class="xar">
+            <div class="km">About</div>
+            <div class="kio">Team <br/>
+Locations <br/>
+Privacy <br/>
+Terms</div>
+          </div>
         </div>
-
-        <div className="card img8">
-                    <img src="https://static.wixstatic.com/media/d78df6_394a136048754355ad8432b30522c761.jpg/v1/fill/w_302,h_302,al_c,q_80,usm_0.66_1.00_0.01/d78df6_394a136048754355ad8432b30522c761.jpg" alt=""/>
-        </div>
-
-        <div className="card img9">
-                    <img src="https://static.wixstatic.com/media/d78df6_24dc2b5011604bc7ada79cbd953a7c5a.jpg/v1/fill/w_302,h_302,al_c,q_80,usm_0.66_1.00_0.01/d78df6_24dc2b5011604bc7ada79cbd953a7c5a.jpg" alt=""/>
-        </div>
-
-      </section>
-
-      <div class="loo">
-        © 2035 Олег Марков. Сайт создан на Wix.com.
-
-
-      </div>
+      
 
     </div>
     
