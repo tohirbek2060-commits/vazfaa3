@@ -1,77 +1,118 @@
-.head {box-shadow: 0 11px 16px rgba(110, 110, 110, 0.342);
-width: calc(100% - 120px);
-height: 70px; display: flex;justify-content: space-between;
-align-items: center; padding: 0 60px; font-size: 19px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
-.kara {
-display: flex;gap: 20px;align-items: center;
-}
-.loo {border-radius: 6px; border: 2px solid rgb(71, 181, 255);
-padding: 6px 20px; color: rgb(66, 195, 255);
-}
-
-.pri {
-text-align: center;
-font-size: 57px;
-margin-top: 70px; 
-}
-.pree {
-text-align: center;
-font-size: 20px;
-margin-top: 20px;
+/* Navbar */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 400px;
+    border-bottom: 1px solid #ddd;
 }
 
-.karta {margin-top: 70px;
-width: 100%;display: flex;
-justify-content: center; gap: 50px;
+.nav ul { margin-right: 580px;
+    display: flex;
+    gap: 20px;
+    list-style: none;
 }
 
-.karda {
-width: 310px;
-border: 1px solid rgba(141, 141, 141, 0.521);
-}
-.daa {background-color: #bbbbbb38;
-width: 100%;
-height: 40px;
-text-align: center;
-font-size: 27px;
-border-bottom: 1px solid rgba(141, 141, 141, 0.521);
-}
-.joo {display: flex; justify-content: center;
-text-align: center; font-size: 33px; margin-top: 20px;
-}
-.joo div {
-font-weight: bold;
-}
-.mee {
-font-size: 20px; text-align: center; margin-top: 20px;
+.cart {
+    padding: 8px 15px;
+    border: 1px solid black;
+    background: white;
+    cursor: pointer;
 }
 
-.bee {
-width: 260px; border: 1px solid rgb(20, 101, 223); padding: 7px 0;
-font-size: 19px; color: rgb(22, 123, 218);
-margin: auto; text-align: center; border-radius: 7px; 
-margin-bottom: 20px;
-margin-top: 38px;
-}
-.bee2 {
-width: 260px; padding: 7px 0; background-color: #0f6fee;
-font-size: 19px; color: rgb(255, 255, 255);
-margin: auto; text-align: center; border-radius: 7px; 
-margin-bottom: 20px;
-margin-top: 38px;
+/* Hero */
+.hero {
+    background: #212529;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
 }
 
-.marta {padding-bottom: 50px;
-display: flex; width: 1035px;margin: auto; margin-top: 40px;
-padding-top: 30px; border-top: 1px solid rgba(161, 161, 161, 0.425);
-justify-content: space-between;
+.hero h1 {
+    font-size: 60px;
 }
 
-img {
-width: 34px;
+.hero p {
+    color: #ccc;
+    margin-top: 10px;
 }
-.km {
-font-weight: bold;
+
+/* Products */
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+    padding: 70px 340px;
+}
+
+.card {
+    border: 1px solid #ddd;
+
+    text-align: center;
+    position: relative;
+    border-radius: 8px;
+    padding-bottom: 10px;
+}
+.koo {
+width: 100%; height: 150px; color: white;
+text-align: center; display: flex;align-items: center;
+justify-content: center; background-color: #222222;
+}
+
+.img {font-size: 28px; color: #2929296e;
+    height: 200px;
+    background: #dddddd93;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.sale {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: black;
+    color: white;
+    padding: 5px 8px;
+    font-size: 12px;
+    border-radius: 5px;
+}
+h3 {
+margin: 20px 0;
+}
+.gg {
+margin-bottom: 0px;
+}
+p {
+margin: 5px 0;
+}
+
+.card button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: 1px solid black;
+    background: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
 }
