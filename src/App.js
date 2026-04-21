@@ -1,100 +1,164 @@
-import './App.css';
+import "./App.css";
 
 function App() {
   return (
-    <div className="container">
-      
-<header>
-    <div class="nav">
-        <h2>Start Bootstrap</h2>
-        <ul>
-            <li>Home</li>
-            <li>About</li>
-            <li>Shop</li>
-        </ul>
-        <button class="cart">🛒 Cart (0)</button>
+    <div>
+
+      <div class="aa">
+        <div class="ss">Start Bootstrap</div>
+        <div class="hh">
+          <div>Home</div>
+          <div>About</div>
+          <div>Contact</div>
+          <div>Blog</div>
+        </div>
+      </div>
+
+      {/* HEADER */}
+      <header className="header">
+        <h1>Welcome to Blog Home!</h1>
+        <p>A Bootstrap 5 starter layout for your next blog homepage</p>
+      </header>
+
+      <div className="container">
+
+        {/* LEFT */}
+        <div className="main">
+          <div className="card">
+            <div class="rasm">850 x 350</div>
+
+            <div className="card-body">
+              <span className="date">January 1, 2023</span>
+              <h2>Featured Post Title</h2>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Reiciendis aliquid atque, nulla?
+              </p>
+
+              <button>Read more →</button>
+            </div>
+          </div>
+
+
+        <div class="haa">
+          <div className="cardw">
+            <div class="rasmw">700 x 350</div>
+
+            <div className="card-bodyw">
+              <span className="datew">January 1, 2023</span>
+              <h2>Post Title</h2>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Reiciendis aliquid atque, nulla?
+              </p>
+
+              <button>Read more →</button>
+            </div>
+          </div>
+
+          <div className="cardw">
+            <div class="rasmw">700 x 350</div>
+
+            <div className="card-bodyw">
+              <span className="datew">January 1, 2023</span>
+              <h2>Post Title</h2>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Reiciendis aliquid atque, nulla?
+              </p>
+
+              <button>Read more →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="haa">
+          <div className="cardw">
+            <div class="rasmw">700 x 350</div>
+
+            <div className="card-bodyw">
+              <span className="datew">January 1, 2023</span>
+              <h2>Post Title</h2>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Reiciendis aliquid atque, nulla?
+              </p>
+
+              <button>Read more →</button>
+            </div>
+          </div>
+
+          <div className="cardw">
+            <div class="rasmw">700 x 350</div>
+
+            <div className="card-bodyw">
+              <span className="datew">January 1, 2023</span>
+              <h2>Post Title</h2>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Reiciendis aliquid atque, nulla?
+              </p>
+
+              <button>Read more →</button>
+            </div>
+          </div>
+        </div>  
+
+        <div class="dd"></div>  
+
+        <div class="joo">
+          <div class="f1">Newer</div>
+          <div class="f2">1</div>
+          <div class="f3">2</div>
+          <div class="f4">3</div>
+          <div class="f5">...</div>
+          <div class="f6">15</div>
+          <div class="f7">Older</div>
+       </div>   
+
+  
+
+        </div>
+
+        {/* RIGHT */}
+        <aside className="sidebar">
+
+          <div className="widget">
+            <h3>Search</h3>
+            <div className="search-box">
+              <input type="text" placeholder="Enter search term..." />
+              <button>Go!</button>
+            </div>
+          </div>
+
+          <div className="widget">
+            <h3>Categories</h3>
+            <div className="links">
+          <div>Web Design</div>
+           <div>HTML</div>
+           <div>Freebies</div>
+           <div>JavaScript</div>
+           <div>CSS</div>
+           <div>Tutorials</div>
+          </div>
+          </div>
+
+          <div className="widget">
+            <h3>Side Widget</h3>
+            <p>
+              You can put anything you want inside of these side widgets.
+              They are easy to use.
+            </p>
+          </div>
+
+        </aside>
+
+            
+
+      </div>
+        <div class="kk">Copyright © Your Website 2023</div>
+
     </div>
-</header>
-
-
-<section class="hero">
-    <h1>Shop in style</h1>
-    <p>With this shop homepage template</p>
-</section>
-
-<section class="products">
-
-    <div class="card">
-        <div class="img">450 x 300</div>
-        <h3>Fancy Product</h3>
-        <p>$40.00 - $80.00</p>
-        <button>View options</button>
-    </div>
-
-    <div class="card">
-        <div class="img">450 x 300</div>
-        <span class="sale">Sale</span>
-        <h3 class="gg">Special Item</h3>
-        <p>⭐️⭐️⭐️⭐️⭐️</p>
-        <p><del>$20.00</del> $18.00</p>
-        <button>Add to cart</button>
-    </div>
-
-    <div class="card">
-        <div class="img">450 x 300</div>
-        <span class="sale">Sale</span>
-        <h3>Sale Item</h3>
-        <p><del>$50.00</del> $25.00</p>
-        <button>Add to cart</button>
-    </div>
-
-    <div class="card">
-        <div class="img">450 x 300</div>
-        <h3 class="gg">Popular Item</h3>
-        <p>⭐️⭐️⭐️⭐️⭐️</p>
-        <p>$40.00</p>
-        <button>Add to cart</button>
-    </div>
-
-    <div class="card">
-        <div class="img">450 x 300</div>
-        <span class="sale">Sale</span>
-        <h3>Fancy Product</h3>
-        <p>$40.00 - $80.00</p>
-        <button>View options</button>
-    </div>
-
-    <div class="card">
-        <div class="img">450 x 300</div>
-        <h3>Special Item</h3>
-
-        <p><del>$20.00</del> $18.00</p>
-        <button>Add to cart</button>
-    </div>
-
-    <div class="card">
-        <div class="img">450 x 300</div>
-        <span class="sale">Sale</span>
-        <h3 class="gg">Sale Item</h3>
-                <p>⭐️⭐️⭐️⭐️⭐️</p>
-        <p><del>$50.00</del> $25.00</p>
-        <button>Add to cart</button>
-    </div>
-
-    <div class="card">
-        <div class="img">450 x 300</div>
-        <h3 class="gg">Popular Item</h3>
-        <p>⭐️⭐️⭐️⭐️⭐️</p>
-        <p>$40.00</p>
-        <button>Add to cart</button>
-    </div>
-
-</section>
-
-<div class="koo">Copyright © Your Website 2023</div>
-
-    </div>
-    
   );
 }
 
